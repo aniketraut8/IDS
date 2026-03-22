@@ -44,7 +44,7 @@ This project implements a powerful Intrusion Detection System (IDS) that leverag
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/abhii019/IDS.git
+   git clone https://github.com/aniketraut8/IDS.git
    cd IDSRun the main script:
 
 2.Create virtual environment:
